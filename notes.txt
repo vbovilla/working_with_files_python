@@ -1,0 +1,35 @@
+how to list a directory
+
+#Spring Framework 7 Workshop: Building Resilient Apps
+* Google's system design philosophy, design to handle faults / failures gracefully
+* Netflix choas monkey
+* Resilience4J
+
+Using Circuit breakers to prevent cascading failures.
+
+
+
+
+# Finding Files
+1. os.startswith
+2. os.endswith
+3. fnmatch
+5. glob
+
+
+# Working with Files and Folders
+1. Getting file attributes
+2. Traversing a directory
+3. Copying files
+4. Moving files
+5. Renaming files
+6. Deleting files
+
+
+# working with Archiving Files
+1. archive - collection of compressed files
+2. most common archives - zip, rar
+3. create a ZIP file
+4. Adding files to a ZIP files
+5. Reading a ZIP file
+6. Extracting a ZIP file
