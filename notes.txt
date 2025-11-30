@@ -33,3 +33,11 @@ Using Circuit breakers to prevent cascading failures.
 4. Adding files to a ZIP files
 5. Reading a ZIP file
 6. Extracting a ZIP file
+
+
+# Working with text files (Reading and Writing Files)
+1. working with text files
+2. working with CSV files
+3. working with XML files
+4. working with JSON files
+5. Persisting objects
